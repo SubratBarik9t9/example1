@@ -1,0 +1,6 @@
+print(2**3**2)
+print(2*3**3*4)
+print(10-4*2)
+print(-18//4)
+print(2%6)
+print(36/4)
